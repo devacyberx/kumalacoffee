@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Kumala · Petani Kopi Muda Lampung Utara</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVIGATION WITH HAMBURGER MENU -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Kumala<span class="nav-dot">.</span></div>
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Beranda</a>
+                <a href="#tentang">Tentang</a>
+                <a href="#kebun">Kebun</a>
+                <a href="#galeri">Galeri</a>
+                <a href="#kontak">Kontak</a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars" id="menuIcon"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-image-wrapper fade-up">
+                <img src="Kumala.png" alt="Kumala" class="hero-img">
+            </div>
+            
+            <div class="hero-content fade-up">
+                <h1 class="hero-title">Kumala</h1>
+                <p class="hero-subtitle">Petani Kopi</p>
+                
+                <!-- 3 TABEL HORIZONTAL -->
+                <div class="hero-stats-container">
+                    <div class="stat-box">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">LAHAN</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">TAHUN BERTANI</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">PETANI BINAAN</span>
+                    </div>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="#tentang" class="btn btn-primary">Cerita Saya</a>
+                    <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TENTANG SECTION -->
+    <section class="section" id="tentang">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">TENTANG SAYA</span>
+                <h2 class="section-title">Memulai dari<br>Kebun Keluarga</h2>
+            </div>
+            
+            <div class="tentang-grid">
+                <div class="tentang-story fade-up">
+                    <p class="tentang-text dropcap">Halo, saya Kumala. Tahun 2026 ini usia saya 21 tahun. Sejak kecil, saya sudah akrab dengan biji kopi dan tanah merah Lampung. Ayah saya petani, kakek saya juga petani. Tapi saya ingin jadi petani yang berbeda - petani yang bisa membawa kopi kita langsung ke pasar internasional.</p>
+                    
+                    <p class="tentang-text">Tiga tahun lalu, saya mulai mengelola 3 lahan keluarga di <strong>Pekurun Utara, Desa Peninjauan, Lampung Utara</strong>. Luasnya memang tidak besar, tapi saya belajar banyak. Saya ikut menanam, merawat, memanen, sampai mengeringkan sendiri. Saya juga ngajak teman-teman muda di desa untuk ikut belajar. Sekarang, ada lebih dari 50 petani yang rutin diskusi dan belajar bareng di kebun saya.</p>
+                    
+                    <div class="tentang-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <p>Kopi itu bukan cuma biji. Ada cerita, ada keringat, ada mimpi di setiap tegukannya.</p>
+                    </div>
+                    
+                    <p class="tentang-text">Saya percaya, kopi berkualitas dimulai dari kebun yang dirawat dengan hati. Setiap pohon saya tanam sendiri, setiap ceri saya petik di waktu yang tepat. Ini bukan hanya pekerjaan - ini panggilan.</p>
+                    
+                    <div class="tentang-signature">
+                        <img src="Kumala.png" alt="Kumala" class="signature-img">
+                        <div>
+                            <strong>Kumala</strong>
+                            <span>Petani Kopi</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tentang-facts fade-up">
+                    <div class="fact-card">
+                        <i class="fas fa-map-marked-alt fact-icon"></i>
+                        <h3>Lokasi</h3>
+                        <p>Pekurun Utara, Desa Peninjauan<br>Kecamatan Abung Tengah<br>Lampung Utara</p>
+                    </div>
+                    
+                    <div class="fact-card">
+                        <i class="fas fa-calendar-alt fact-icon"></i>
+                        <h3>5+ Tahun</h3>
+                        <p>Belajar dan praktik langsung di kebun sejak umur 16 tahun.</p>
+                    </div>
+                    
+                    <div class="fact-card">
+                        <i class="fas fa-users fact-icon"></i>
+                        <h3>50+ Petani</h3>
+                        <p>Komunitas belajar informal di desa, diskusi soal kopi setiap bulan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEBUN SECTION -->
+    <section class="section bg-cream" id="kebun">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">KEBUN SAYA</span>
+                <h2 class="section-title">Tiga Lahan,<br>Satu Cinta</h2>
+            </div>
+            
+            <div class="kebun-grid">
+                <!-- Lahan 1 -->
+                <div class="kebun-card fade-up">
+                    <div class="kebun-image">
+                        <img src="Lahanatas.png" alt="Lahan Atas">
+                        <div class="kebun-badge">Lahan Atas</div>
+                    </div>
+                    <div class="kebun-content">
+                        <h3>Lahan Atas · 1,8 Ha</h3>
+                        <p class="kebun-lokasi"><i class="fas fa-location-dot"></i> Pekurun Utara</p>
+                        <div class="kebun-detail">
+                            <span><i class="fas fa-mountain"></i> 1200 mdpl</span>
+                            <span><i class="fas fa-leaf"></i> Arabika</span>
+                            <span><i class="fas fa-droplet"></i> Natural & Honey</span>
+                        </div>
+                        <p class="kebun-desc">Lahan tertua, warisan kakek. Di sini saya belajar merasakan kopi pertama kali.</p>
+                    </div>
+                </div>
+                
+                <!-- Lahan 2 -->
+                <div class="kebun-card fade-up">
+                    <div class="kebun-image">
+                        <img src="Lahantengah.jpg" alt="Lahan Tengah">
+                        <div class="kebun-badge">Lahan Tengah</div>
+                    </div>
+                    <div class="kebun-content">
+                        <h3>Lahan Tengah · 1,5 Ha</h3>
+                        <p class="kebun-lokasi"><i class="fas fa-location-dot"></i> Pekurun Utara</p>
+                        <div class="kebun-detail">
+                            <span><i class="fas fa-mountain"></i> 900 mdpl</span>
+                            <span><i class="fas fa-seedling"></i> Robusta</span>
+                            <span><i class="fas fa-droplet"></i> Washed</span>
+                        </div>
+                        <p class="kebun-desc">Lahan yang saya kelola sendiri sejak awal. Tempat eksperimen proses washing.</p>
+                    </div>
+                </div>
+                
+                <!-- Lahan 3 -->
+                <div class="kebun-card fade-up">
+                    <div class="kebun-image">
+                        <img src="Lahanbaru.jpg" alt="Lahan Baru">
+                        <div class="kebun-badge">Lahan Baru</div>
+                    </div>
+                    <div class="kebun-content">
+                        <h3>Lahan Baru · 1,2 Ha</h3>
+                        <p class="kebun-lokasi"><i class="fas fa-location-dot"></i> Pekurun Utara</p>
+                        <div class="kebun-detail">
+                            <span><i class="fas fa-mountain"></i> 1100 mdpl</span>
+                            <span><i class="fas fa-leaf"></i> Arabika</span>
+                            <span><i class="fas fa-flask"></i> Eksperimen</span>
+                        </div>
+                        <p class="kebun-desc">Lahan baru, lagi uji coba varietas dan proses. Kerjasama dengan dinas pertanian.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERI SECTION -->
+    <section class="section" id="galeri">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">DI BALIK LAYAR</span>
+                <h2 class="section-title">Hari-hari Saya<br>di Kebun</h2>
+            </div>
+            
+            <div class="galeri-grid">
+                <div class="galeri-item galeri-item-large">
+                    <img src="Panen.jpg" alt="Panen Kopi">
+                    <div class="galeri-caption">
+                        <span>Panen bareng teman-teman</span>
+                    </div>
+                </div>
+                <div class="galeri-item">
+                    <img src="Sortir.jpg" alt="Sortir Biji">
+                    <div class="galeri-caption">
+                        <span>Sortir manual</span>
+                    </div>
+                </div>
+                <div class="galeri-item">
+                    <img src="Cherry.jpg" alt="Buah Kopi">
+                    <div class="galeri-caption">
+                        <span>Cerry matang</span>
+                    </div>
+                </div>
+                <div class="galeri-item">
+                    <img src="Greenbean.jpg" alt="Biji Kopi">
+                    <div class="galeri-caption">
+                        <span>Green beans siap kirim</span>
+                    </div>
+                </div>
+                <div class="galeri-item">
+                    <img src="Menimbang.jpg" alt="Menimbang">
+                    <div class="galeri-caption">
+                        <span>Menimbang hasil panen</span>
+                    </div>
+                </div>
+                <div class="galeri-item">
+                    <img src="Kebunpagi.jpg" alt="Kebun Pagi">
+                    <div class="galeri-caption">
+                        <span>Pagi di kebun</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTNER SECTION -->
+    <section class="section bg-leaf" id="partner">
+        <div class="container">
+            <div class="partner-card fade-up">
+                <div class="partner-content">
+                    <span class="partner-tagline">EXPORT PARTNER</span>
+                    <h2 class="partner-title">BeanScript Coffee</h2>
+                    <p class="partner-text">Bersama Deva, kami mengembangkan platform ekspor kopi langsung dari petani ke buyer internasional. Di sini, kopi dari lahan saya dan petani binaan lainnya dikurasi dan dipasarkan ke seluruh dunia.</p>
+                    
+                    <div class="partner-links">
+                        <a href="https://beanscript.ct.ws" target="_blank" class="partner-link-btn">
+                            <i class="fas fa-external-link-alt"></i> BeanScript Coffee
+                        </a>
+                        <a href="https://devastack.vercel.app" target="_blank" class="partner-link-btn">
+                            <i class="fas fa-user"></i> Portfolio Deva
+                        </a>
+                    </div>
+                    
+                    <div class="partner-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Kumala adalah petani muda dengan visi besar. Kopinya berkualitas, dan semangatnya menular."</p>
+                        <span class="partner-quote-author">- Deva, Partner Ekspor</span>
+                    </div>
+                </div>
+                <div class="partner-image">
+                    <img src="Deva.jpg" alt="BeanScript Coffee">
+                    <div class="partner-image-border"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK SECTION DENGAN EMAILJS -->
+    <section class="section" id="kontak">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">HUBUNGI SAYA</span>
+            </div>
+            
+            <div class="kontak-wrapper">
+                <!-- Info Kumala -->
+                <div class="kontak-card fade-up">
+                    <div class="kontak-avatar">
+                        <img src="Kumala.png" alt="Kumala">
+                        <h3>Kumala</h3>
+                    </div>
+                    
+                    <div class="kontak-info">
+                        <a href="mailto:kumala@beanscript.coffee" class="kontak-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>kumala@beanscript.coffee</span>
+                        </a>
+                        <a href="#" class="kontak-item">
+                            <i class="fab fa-instagram"></i>
+                            <span>@kumala.coffee</span>
+                        </a>
+                        <div class="kontak-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Pekurun Utara, Desa Peninjauan<br>Lampung Utara</span>
+                        </div>
+                    </div>
+                    
+                    <div class="kontak-badge">
+                        <span>Response 1-2 hari</span>
+                    </div>
+                </div>
+                
+                <!-- Form Email dengan EmailJS -->
+                <form class="kontak-form fade-up" id="contactForm">
+                    <h3>Kirim Pesan</h3>
+                    <p>Isi form di bawah, pesan akan dikirim langsung ke email Kumala</p>
+                    
+                    <div class="form-group">
+                        <input type="text" placeholder="Nama kamu *" class="form-input" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email kamu *" class="form-input" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subjek *" class="form-input" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Pesan kamu *" class="form-input" id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        <i class="fas fa-paper-plane"></i> Kirim Pesan
+                    </button>
+                    
+                    <div id="formStatus" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <h3>Kumala</h3>
+                </div>
+                <div class="footer-center">
+                    <p>© 2026 All Rights Reserved</p>
+                </div>
+                <div class="footer-right">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
